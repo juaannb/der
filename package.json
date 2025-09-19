@@ -1,0 +1,30 @@
+{
+  "name": "flores-amarillas-animadas",
+  "version": "1.0.0",
+  "description": "Animación interactiva de flores amarillas con música de ambientación",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server --port=8000"
+  },
+  "keywords": [
+    "animacion",
+    "flores",
+    "canvas",
+    "javascript",
+    "css",
+    "html",
+    "musica",
+    "ambientacion"
+  ],
+  "author": "Juan",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
